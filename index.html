@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AYYUB TECHNO SALE — iPhone katalogi, muddatli to'lov</title>
+<meta name="description" content="Andijon, Yangi bozor. Yangi va ishlatilgan iPhone'lar, 40% boshlang'ich to'lov bilan 1–8 oyga muddatli to'lov.">
+<style>
+@font-face{font-family:A;src:url(fonts/archivo-latin-400-normal.woff2) format('woff2');font-weight:400}
+@font-face{font-family:A;src:url(fonts/archivo-latin-800-normal.woff2) format('woff2');font-weight:800}
+:root{--bg:#0d0f14;--card:#171a22;--line:#262a35;--ink:#f3f1ea;--mute:#9a9fae;--acc:#ffcf3a;--grn:#3ccf8e}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 A,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+header{padding:28px 18px 18px;max-width:1100px;margin:auto}
+.brand{font-weight:800;font-size:28px;letter-spacing:-.5px;line-height:1.05}
+.brand b{color:var(--acc)}
+.tag{color:var(--mute);margin-top:6px}
+.info{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.info a,.info span{border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px}
+.info .tg{background:#2aa3e0;border-color:#2aa3e0;color:#fff;font-weight:800}
+.ph{background:var(--acc);border-color:var(--acc)!important;color:#111;font-weight:800}
+.bar{position:sticky;top:0;z-index:5;background:rgba(13,15,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar div{max-width:1100px;margin:auto;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar input{flex:1 1 100%;min-width:0;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:10px 12px;font:inherit}
+.bar button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--mute);border-radius:10px;padding:10px 12px;font:inherit;cursor:pointer;white-space:nowrap}
+.bar button.on{background:var(--ink);color:#111;border-color:var(--ink);font-weight:800}
+main{max-width:1100px;margin:auto;padding:16px 12px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pic{position:relative;aspect-ratio:3/4;background:#000}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:8px;left:8px;font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;background:var(--grn);color:#062}
+.badge.bu{background:#e9e6dc;color:#333}
+.b{padding:10px 11px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.n{font-weight:800;font-size:15px;line-height:1.2}
+.s{color:var(--mute);font-size:12px}
+.pr{font-weight:800;font-size:22px;color:var(--acc);margin-top:2px}
+.mo{font-size:13px}
+.mo b{color:var(--grn)}
+details{margin-top:6px;border-top:1px solid var(--line);padding-top:6px}
+summary{cursor:pointer;font-size:13px;color:var(--mute);list-style:none}
+summary::after{content:' ▾'}
+details[open] summary::after{content:' ▴'}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}
+td{padding:3px 0;border-bottom:1px dashed var(--line)}
+td:last-child{text-align:right;font-weight:800}
+.act{display:flex;gap:6px;margin-top:auto;padding-top:10px}
+.act a{flex:1;text-align:center;border-radius:10px;padding:9px 4px;font-size:13px;font-weight:800}
+.act .t{background:#2aa3e0;color:#fff}
+.act .p{background:var(--line)}
+.empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:40px}
+footer{max-width:1100px;margin:auto;padding:0 18px 40px;color:var(--mute);font-size:12.5px}
+@media(min-width:700px){.bar input{flex:1 1 auto}.bar button{flex:0}.brand{font-size:40px}main{gap:16px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">AYYUB <b>TECHNO</b> SALE</div>
+  <div class="tag">Yangi va ishlatilgan iPhone'lar · 40% boshlang'ich to'lov bilan 1–8 oyga muddatli to'lov · bitta pasport bilan · treyd-in</div>
+  <div class="info">
+    <span>📍 Andijon, Yangi bozor, Ma'muriy sud oldida</span>
+    <span>🕑 10:00–22:00</span>
+    <a class="tg" href="https://t.me/ayyubtechnosale">Telegram kanal</a>
+    <a class="ph" href="tel:+998970602820">+998 97 060 28 20</a><a class="ph" href="tel:+998937389911">+998 93 738 99 11</a>
+  </div>
+</header>
+<div class="bar"><div>
+  <input id="q" type="search" placeholder="Model qidirish: 16 Pro Max, 256…" aria-label="Qidirish">
+  <button data-f="all" class="on">Hammasi</button>
+  <button data-f="new">Yangi</button>
+  <button data-f="bu">B/U</button>
+</div></div>
+<main id="list"></main>
+<footer>Narxlar Telegram kanaldagi e'lon bo'yicha. Telefon sotilgan bo'lishi mumkin — mavjudligini Telegram yoki telefon orqali so'rang. Oylik to'lov 40% boshlang'ich to'lovdan keyingi summa.</footer>
+<script>
+const D=[{"id": "664", "name": "iPhone 18 Pro Max", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 1640, "down": 656, "months": {"1": 1141, "2": 600, "3": 417, "4": 327, "5": 276, "6": 230, "7": 204, "8": 185}}, {"id": "663", "name": "iPhone 18 Pro", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 1450, "down": 580, "months": {"1": 1009, "2": 531, "3": 368, "4": 289, "5": 244, "6": 203, "7": 180, "8": 163}}, {"id": "662", "name": "iPhone 17 Pro", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": true, "price": 1290, "down": 516, "months": {"1": 898, "2": 472, "3": 328, "4": 257, "5": 217, "6": 181, "7": 160, "8": 145}}, {"id": "661", "name": "iPhone 17 Pro Max", "mem": "256GB", "bat": 100, "cycles": null, "sim": "2SIM", "box": true, "new": false, "price": 1340, "down": 536, "months": {"1": 933, "2": 490, "3": 340, "4": 267, "5": 225, "6": 188, "7": 167, "8": 151}}, {"id": "660", "name": "iPhone 15 Pro", "mem": "128GB", "bat": 82, "cycles": null, "sim": "SIM+ESIM", "box": false, "new": false, "price": 600, "down": 240, "months": {"1": 418, "2": 220, "3": 152, "4": 120, "5": 101, "6": 84, "7": 75, "8": 68}}, {"id": "659", "name": "iPhone 15 Pro", "mem": "256GB", "bat": 80, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 600, "down": 240, "months": {"1": 418, "2": 220, "3": 152, "4": 120, "5": 101, "6": 84, "7": 75, "8": 68}}, {"id": "658", "name": "iPhone 18 Pro", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": true, "price": 1590, "down": 636, "months": {"1": 1107, "2": 582, "3": 404, "4": 317, "5": 267, "6": 223, "7": 198, "8": 179}}, {"id": "657", "name": "iPhone 16 Pro Max", "mem": "256GB", "bat": 92, "cycles": null, "sim": "1 SIM", "box": true, "new": false, "price": 900, "down": 360, "months": {"1": 626, "2": 329, "3": 229, "4": 180, "5": 151, "6": 126, "7": 112, "8": 101}}, {"id": "656", "name": "iPhone 17 Pro", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": true, "price": 1300, "down": 520, "months": {"1": 905, "2": 476, "3": 330, "4": 259, "5": 218, "6": 182, "7": 162, "8": 146}}, {"id": "655", "name": "iPhone 13", "mem": "128GB", "bat": 85, "cycles": null, "sim": "SIM+ESIM", "box": false, "new": false, "price": 330, "down": 132, "months": {"1": 230, "2": 121, "3": 84, "4": 66, "5": 55, "6": 46, "7": 41, "8": 37}}, {"id": "654", "name": "iPhone 13 Pro", "mem": "256GB", "bat": 100, "cycles": null, "sim": "1 SIM", "box": false, "new": false, "price": 410, "down": 164, "months": {"1": 285, "2": 150, "3": 104, "4": 82, "5": 69, "6": 57, "7": 51, "8": 46}}, {"id": "653", "name": "iPhone Air", "mem": "256GB", "bat": 100, "cycles": 18, "sim": "ESIM+ESIM", "box": true, "new": false, "price": 880, "down": 352, "months": {"1": 612, "2": 322, "3": 224, "4": 176, "5": 148, "6": 123, "7": 109, "8": 99}}, {"id": "652", "name": "iPhone 18 Pro", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": true, "price": 1550, "down": 620, "months": {"1": 1079, "2": 567, "3": 394, "4": 309, "5": 260, "6": 217, "7": 193, "8": 174}}, {"id": "651", "name": "iPhone 15 Pro", "mem": "256GB", "bat": 82, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 630, "down": 252, "months": {"1": 438, "2": 231, "3": 160, "4": 126, "5": 106, "6": 88, "7": 78, "8": 71}}, {"id": "650", "name": "iPhone 16 Pro", "mem": "128GB", "bat": 89, "cycles": null, "sim": "1 SIM", "box": false, "new": false, "price": 710, "down": 284, "months": {"1": 494, "2": 260, "3": 180, "4": 142, "5": 119, "6": 99, "7": 88, "8": 80}}, {"id": "649", "name": "iPhone 14 Pro", "mem": "128GB", "bat": 78, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 480, "down": 192, "months": {"1": 334, "2": 176, "3": 122, "4": 96, "5": 81, "6": 67, "7": 60, "8": 54}}, {"id": "648", "name": "iPhone Air", "mem": "256GB", "bat": 100, "cycles": null, "sim": "ESIM+ESIM", "box": true, "new": true, "price": 930, "down": 372, "months": {"1": 647, "2": 340, "3": 236, "4": 186, "5": 156, "6": 130, "7": 116, "8": 105}}, {"id": "647", "name": "iPhone 18 Pro", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": true, "price": 1350, "down": 540, "months": {"1": 940, "2": 494, "3": 343, "4": 269, "5": 227, "6": 189, "7": 168, "8": 152}}, {"id": "646", "name": "iPhone 17 Pro Max", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 1350, "down": 540, "months": {"1": 940, "2": 494, "3": 343, "4": 269, "5": 227, "6": 189, "7": 168, "8": 152}}, {"id": "645", "name": "iPhone 18 Pro Max", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": true, "price": 1710, "down": 684, "months": {"1": 1190, "2": 626, "3": 434, "4": 341, "5": 287, "6": 239, "7": 213, "8": 192}}, {"id": "644", "name": "iPhone 16 Pro", "mem": "256GB", "bat": 88, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 760, "down": 304, "months": {"1": 529, "2": 278, "3": 193, "4": 152, "5": 128, "6": 106, "7": 94, "8": 86}}, {"id": "643", "name": "iPhone 13 Pro", "mem": "128GB", "bat": 76, "cycles": null, "sim": "1 SIM", "box": false, "new": false, "price": 390, "down": 156, "months": {"1": 271, "2": 143, "3": 99, "4": 78, "5": 66, "6": 55, "7": 48, "8": 44}}, {"id": "642", "name": "iPhone 17 Pro Max", "mem": "256GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 1200, "down": 480, "months": {"1": 835, "2": 439, "3": 305, "4": 239, "5": 202, "6": 168, "7": 149, "8": 135}}, {"id": "640", "name": "iPhone 17 Pro Max", "mem": "512GB", "bat": 100, "cycles": 48, "sim": "SIM+ESIM", "box": true, "new": false, "price": 1440, "down": 576, "months": {"1": 1002, "2": 527, "3": 366, "4": 287, "5": 242, "6": 202, "7": 179, "8": 162}}, {"id": "639", "name": "iPhone 15 Pro Max", "mem": "256GB", "bat": 80, "cycles": null, "sim": "SIM+ESIM", "box": false, "new": false, "price": 650, "down": 260, "months": {"1": 452, "2": 238, "3": 165, "4": 130, "5": 109, "6": 91, "7": 81, "8": 73}}, {"id": "638", "name": "iPhone 13 Pro Max", "mem": "256GB", "bat": 80, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": true, "price": 490, "down": 196, "months": {"1": 341, "2": 179, "3": 124, "4": 98, "5": 82, "6": 69, "7": 61, "8": 55}}, {"id": "637", "name": "iPhone 17 Pro Max", "mem": "256GB", "bat": 97, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": false, "price": 1200, "down": 480, "months": {"1": 835, "2": 439, "3": 305, "4": 239, "5": 202, "6": 168, "7": 149, "8": 135}}, {"id": "636", "name": "iPhone 18 Pro Max", "mem": "512GB", "bat": 100, "cycles": null, "sim": "SIM+ESIM", "box": true, "new": true, "price": 2080, "down": 832, "months": {"1": 1448, "2": 761, "3": 528, "4": 415, "5": 349, "6": 291, "7": 259, "8": 234}}, {"id": "635", "name": "iPhone 18 Pro Max", "mem": "256GB", "bat": 100, "cycles": 63, "sim": "SIM+ESIM", "box": true, "new": false, "price": 1560, "down": 624, "months": {"1": 1086, "2": 571, "3": 396, "4": 311, "5": 262, "6": 218, "7": 194, "8": 176}}, {"id": "634", "name": "iPhone 17 Pro", "mem": "256GB", "bat": 100, "cycles": 22, "sim": "SIM+ESIM", "box": true, "new": false, "price": 1220, "down": 488, "months": {"1": 849, "2": 447, "3": 310, "4": 243, "5": 205, "6": 171, "7": 152, "8": 137}}];
+const L=document.getElementById('list'),Q=document.getElementById('q');let F='all';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function card(d){
+  const m=d.months||{},rows=Object.keys(m).sort((a,b)=>a-b).map(k=>`<tr><td>${k} oy</td><td>${m[k]}$</td></tr>`).join('');
+  const bat=d.bat!=null?`🔋 ${d.bat}%${d.cycles?` · ${d.cycles} sikl`:''}`:'';
+  return `<article class="c"><div class="pic"><img loading="lazy" src="img/${esc(d.id)}.jpg" alt="${esc(d.name)} ${esc(d.mem)}"><span class="badge ${d.new?'':'bu'}">${d.new?'YANGI':'B/U'}</span></div>
+  <div class="b"><div class="n">${esc(d.name)} ${esc(d.mem)}</div>
+  <div class="s">${[bat,esc(d.sim),d.box?'Qutisi bor':''].filter(Boolean).join(' · ')}</div>
+  <div class="pr">${d.price}$</div>
+  ${m['8']?`<div class="mo">Oyiga <b>${m['8']}$</b> dan</div>`:''}
+  ${rows?`<details><summary>Muddatli to'lov jadvali</summary><table><tr><td>Boshlang'ich (40%)</td><td>${d.down}$</td></tr>${rows}</table></details>`:''}
+  <div class="act"><a class="t" href="https://t.me/ayyubtechnosale/${esc(d.id)}">Telegram</a><a class="p" href="tel:+998970602820">Qo'ng'iroq</a></div></div></article>`}
+function draw(){const q=Q.value.toLowerCase().replace(/\s+/g,'');
+  const r=D.filter(d=>(F==='all'||(F==='new')===!!d.new)&&(d.name+d.mem).toLowerCase().replace(/\s+/g,'').includes(q));
+  L.innerHTML=r.length?r.map(card).join(''):'<div class="empty">Hech narsa topilmadi</div>'}
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.classList.remove('on'));b.classList.add('on');F=b.dataset.f;draw()});
+Q.oninput=draw;draw();
+</script>
+</body>
+</html>

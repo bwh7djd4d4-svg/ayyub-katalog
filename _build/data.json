@@ -1,0 +1,812 @@
+[
+ {
+  "id": "634",
+  "name": "iPhone 17 Pro",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": 22,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 1220,
+  "down": 488,
+  "months": {
+   "1": 849,
+   "2": 447,
+   "3": 310,
+   "4": 243,
+   "5": 205,
+   "6": 171,
+   "7": 152,
+   "8": 137
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n yetti Pro, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi ming ikki yuz yigirma dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "635",
+  "name": "iPhone 18 Pro Max",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": 63,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 1560,
+  "down": 624,
+  "months": {
+   "1": 1086,
+   "2": 571,
+   "3": 396,
+   "4": 311,
+   "5": 262,
+   "6": 218,
+   "7": 194,
+   "8": 176
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n sakkiz Pro Maks, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi ming besh yuz oltmish dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "636",
+  "name": "iPhone 18 Pro Max",
+  "mem": "512GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 2080,
+  "down": 832,
+  "months": {
+   "1": 1448,
+   "2": 761,
+   "3": 528,
+   "4": 415,
+   "5": 349,
+   "6": 291,
+   "7": 259,
+   "8": 234
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n sakkiz Pro Maks, besh yuz o'n ikki gigabayt, yangi. Batareya yuz foiz. Narxi ikki ming sakson dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "637",
+  "name": "iPhone 17 Pro Max",
+  "mem": "256GB",
+  "bat": 97,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 1200,
+  "down": 480,
+  "months": {
+   "1": 835,
+   "2": 439,
+   "3": 305,
+   "4": 239,
+   "5": 202,
+   "6": 168,
+   "7": 149,
+   "8": 135
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n yetti Pro Maks, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya to'qson yetti foiz. Narxi ming ikki yuz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "638",
+  "name": "iPhone 13 Pro Max",
+  "mem": "256GB",
+  "bat": 80,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 490,
+  "down": 196,
+  "months": {
+   "1": 341,
+   "2": 179,
+   "3": 124,
+   "4": 98,
+   "5": 82,
+   "6": 69,
+   "7": 61,
+   "8": 55
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n uch Pro Maks, ikki yuz ellik olti gigabayt, yangi. Batareya sakson foiz. Narxi to'rt yuz to'qson dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "639",
+  "name": "iPhone 15 Pro Max",
+  "mem": "256GB",
+  "bat": 80,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": false,
+  "new": false,
+  "price": 650,
+  "down": 260,
+  "months": {
+   "1": 452,
+   "2": 238,
+   "3": 165,
+   "4": 130,
+   "5": 109,
+   "6": 91,
+   "7": 81,
+   "8": 73
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n besh Pro Maks, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya sakson foiz. Narxi olti yuz ellik dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "640",
+  "name": "iPhone 17 Pro Max",
+  "mem": "512GB",
+  "bat": 100,
+  "cycles": 48,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 1440,
+  "down": 576,
+  "months": {
+   "1": 1002,
+   "2": 527,
+   "3": 366,
+   "4": 287,
+   "5": 242,
+   "6": 202,
+   "7": 179,
+   "8": 162
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n yetti Pro Maks, besh yuz o'n ikki gigabayt, ishlatilgan. Batareya yuz foiz. Narxi ming to'rt yuz qirq dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "642",
+  "name": "iPhone 17 Pro Max",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 1200,
+  "down": 480,
+  "months": {
+   "1": 835,
+   "2": 439,
+   "3": 305,
+   "4": 239,
+   "5": 202,
+   "6": 168,
+   "7": 149,
+   "8": 135
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n yetti Pro Maks, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi ming ikki yuz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "643",
+  "name": "iPhone 13 Pro",
+  "mem": "128GB",
+  "bat": 76,
+  "cycles": null,
+  "sim": "1 SIM",
+  "box": false,
+  "new": false,
+  "price": 390,
+  "down": 156,
+  "months": {
+   "1": 271,
+   "2": 143,
+   "3": 99,
+   "4": 78,
+   "5": 66,
+   "6": 55,
+   "7": 48,
+   "8": 44
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n uch Pro, yuz yigirma sakkiz gigabayt, ishlatilgan. Batareya yetmish olti foiz. Narxi uch yuz to'qson dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "644",
+  "name": "iPhone 16 Pro",
+  "mem": "256GB",
+  "bat": 88,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 760,
+  "down": 304,
+  "months": {
+   "1": 529,
+   "2": 278,
+   "3": 193,
+   "4": 152,
+   "5": 128,
+   "6": 106,
+   "7": 94,
+   "8": 86
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n olti Pro, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya sakson sakkiz foiz. Narxi yetti yuz oltmish dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "645",
+  "name": "iPhone 18 Pro Max",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 1710,
+  "down": 684,
+  "months": {
+   "1": 1190,
+   "2": 626,
+   "3": 434,
+   "4": 341,
+   "5": 287,
+   "6": 239,
+   "7": 213,
+   "8": 192
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n sakkiz Pro Maks, ikki yuz ellik olti gigabayt, yangi. Batareya yuz foiz. Narxi ming yetti yuz o'n dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "646",
+  "name": "iPhone 17 Pro Max",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 1350,
+  "down": 540,
+  "months": {
+   "1": 940,
+   "2": 494,
+   "3": 343,
+   "4": 269,
+   "5": 227,
+   "6": 189,
+   "7": 168,
+   "8": 152
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n yetti Pro Maks, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi ming uch yuz ellik dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "647",
+  "name": "iPhone 18 Pro",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 1350,
+  "down": 540,
+  "months": {
+   "1": 940,
+   "2": 494,
+   "3": 343,
+   "4": 269,
+   "5": 227,
+   "6": 189,
+   "7": 168,
+   "8": 152
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n sakkiz Pro, ikki yuz ellik olti gigabayt, yangi. Batareya yuz foiz. Narxi ming uch yuz ellik dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "648",
+  "name": "iPhone Air",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "ESIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 930,
+  "down": 372,
+  "months": {
+   "1": 647,
+   "2": 340,
+   "3": 236,
+   "4": 186,
+   "5": 156,
+   "6": 130,
+   "7": 116,
+   "8": 105
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon Eyr, ikki yuz ellik olti gigabayt, yangi. Batareya yuz foiz. Narxi to'qqiz yuz o'ttiz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "649",
+  "name": "iPhone 14 Pro",
+  "mem": "128GB",
+  "bat": 78,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 480,
+  "down": 192,
+  "months": {
+   "1": 334,
+   "2": 176,
+   "3": 122,
+   "4": 96,
+   "5": 81,
+   "6": 67,
+   "7": 60,
+   "8": 54
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n to'rt Pro, yuz yigirma sakkiz gigabayt, ishlatilgan. Batareya yetmish sakkiz foiz. Narxi to'rt yuz sakson dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "650",
+  "name": "iPhone 16 Pro",
+  "mem": "128GB",
+  "bat": 89,
+  "cycles": null,
+  "sim": "1 SIM",
+  "box": false,
+  "new": false,
+  "price": 710,
+  "down": 284,
+  "months": {
+   "1": 494,
+   "2": 260,
+   "3": 180,
+   "4": 142,
+   "5": 119,
+   "6": 99,
+   "7": 88,
+   "8": 80
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n olti Pro, yuz yigirma sakkiz gigabayt, ishlatilgan. Batareya sakson to'qqiz foiz. Narxi yetti yuz o'n dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "651",
+  "name": "iPhone 15 Pro",
+  "mem": "256GB",
+  "bat": 82,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 630,
+  "down": 252,
+  "months": {
+   "1": 438,
+   "2": 231,
+   "3": 160,
+   "4": 126,
+   "5": 106,
+   "6": 88,
+   "7": 78,
+   "8": 71
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n besh Pro, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya sakson ikki foiz. Narxi olti yuz o'ttiz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "652",
+  "name": "iPhone 18 Pro",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 1550,
+  "down": 620,
+  "months": {
+   "1": 1079,
+   "2": 567,
+   "3": 394,
+   "4": 309,
+   "5": 260,
+   "6": 217,
+   "7": 193,
+   "8": 174
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n sakkiz Pro, ikki yuz ellik olti gigabayt, yangi. Batareya yuz foiz. Narxi ming besh yuz ellik dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "653",
+  "name": "iPhone Air",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": 18,
+  "sim": "ESIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 880,
+  "down": 352,
+  "months": {
+   "1": 612,
+   "2": 322,
+   "3": 224,
+   "4": 176,
+   "5": 148,
+   "6": 123,
+   "7": 109,
+   "8": 99
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon Eyr, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi sakkiz yuz sakson dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "654",
+  "name": "iPhone 13 Pro",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "1 SIM",
+  "box": false,
+  "new": false,
+  "price": 410,
+  "down": 164,
+  "months": {
+   "1": 285,
+   "2": 150,
+   "3": 104,
+   "4": 82,
+   "5": 69,
+   "6": 57,
+   "7": 51,
+   "8": 46
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n uch Pro, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi to'rt yuz o'n dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "655",
+  "name": "iPhone 13",
+  "mem": "128GB",
+  "bat": 85,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": false,
+  "new": false,
+  "price": 330,
+  "down": 132,
+  "months": {
+   "1": 230,
+   "2": 121,
+   "3": 84,
+   "4": 66,
+   "5": 55,
+   "6": 46,
+   "7": 41,
+   "8": 37
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n uch, yuz yigirma sakkiz gigabayt, ishlatilgan. Batareya sakson besh foiz. Narxi uch yuz o'ttiz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "656",
+  "name": "iPhone 17 Pro",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 1300,
+  "down": 520,
+  "months": {
+   "1": 905,
+   "2": 476,
+   "3": 330,
+   "4": 259,
+   "5": 218,
+   "6": 182,
+   "7": 162,
+   "8": 146
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n yetti Pro, ikki yuz ellik olti gigabayt, yangi. Batareya yuz foiz. Narxi ming uch yuz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "657",
+  "name": "iPhone 16 Pro Max",
+  "mem": "256GB",
+  "bat": 92,
+  "cycles": null,
+  "sim": "1 SIM",
+  "box": true,
+  "new": false,
+  "price": 900,
+  "down": 360,
+  "months": {
+   "1": 626,
+   "2": 329,
+   "3": 229,
+   "4": 180,
+   "5": 151,
+   "6": 126,
+   "7": 112,
+   "8": 101
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n olti Pro Maks, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya to'qson ikki foiz. Narxi to'qqiz yuz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "658",
+  "name": "iPhone 18 Pro",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 1590,
+  "down": 636,
+  "months": {
+   "1": 1107,
+   "2": 582,
+   "3": 404,
+   "4": 317,
+   "5": 267,
+   "6": 223,
+   "7": 198,
+   "8": 179
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n sakkiz Pro, ikki yuz ellik olti gigabayt, yangi. Batareya yuz foiz. Narxi ming besh yuz to'qson dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "659",
+  "name": "iPhone 15 Pro",
+  "mem": "256GB",
+  "bat": 80,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 600,
+  "down": 240,
+  "months": {
+   "1": 418,
+   "2": 220,
+   "3": 152,
+   "4": 120,
+   "5": 101,
+   "6": 84,
+   "7": 75,
+   "8": 68
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n besh Pro, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya sakson foiz. Narxi olti yuz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "660",
+  "name": "iPhone 15 Pro",
+  "mem": "128GB",
+  "bat": 82,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": false,
+  "new": false,
+  "price": 600,
+  "down": 240,
+  "months": {
+   "1": 418,
+   "2": 220,
+   "3": 152,
+   "4": 120,
+   "5": 101,
+   "6": 84,
+   "7": 75,
+   "8": 68
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n besh Pro, yuz yigirma sakkiz gigabayt, ishlatilgan. Batareya sakson ikki foiz. Narxi olti yuz dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "661",
+  "name": "iPhone 17 Pro Max",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "2SIM",
+  "box": true,
+  "new": false,
+  "price": 1340,
+  "down": 536,
+  "months": {
+   "1": 933,
+   "2": 490,
+   "3": 340,
+   "4": 267,
+   "5": 225,
+   "6": 188,
+   "7": 167,
+   "8": 151
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n yetti Pro Maks, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi ming uch yuz qirq dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "662",
+  "name": "iPhone 17 Pro",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": true,
+  "price": 1290,
+  "down": 516,
+  "months": {
+   "1": 898,
+   "2": 472,
+   "3": 328,
+   "4": 257,
+   "5": 217,
+   "6": 181,
+   "7": 160,
+   "8": 145
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n yetti Pro, ikki yuz ellik olti gigabayt, yangi. Batareya yuz foiz. Narxi ming ikki yuz to'qson dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "663",
+  "name": "iPhone 18 Pro",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 1450,
+  "down": 580,
+  "months": {
+   "1": 1009,
+   "2": 531,
+   "3": 368,
+   "4": 289,
+   "5": 244,
+   "6": 203,
+   "7": 180,
+   "8": 163
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n sakkiz Pro, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi ming to'rt yuz ellik dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ },
+ {
+  "id": "664",
+  "name": "iPhone 18 Pro Max",
+  "mem": "256GB",
+  "bat": 100,
+  "cycles": null,
+  "sim": "SIM+ESIM",
+  "box": true,
+  "new": false,
+  "price": 1640,
+  "down": 656,
+  "months": {
+   "1": 1141,
+   "2": 600,
+   "3": 417,
+   "4": 327,
+   "5": 276,
+   "6": 230,
+   "7": 204,
+   "8": 185
+  },
+  "phones": [
+   "+998 97 060 28 20",
+   "+998 93 738 99 11"
+  ],
+  "vo": "Ayfon o'n sakkiz Pro Maks, ikki yuz ellik olti gigabayt, ishlatilgan. Batareya yuz foiz. Narxi ming olti yuz qirq dollar! Muddatli to'lov ham bor — boshlang'ich to'lov qirq foiz bilan! AYYUB TECHNO SALE — hoziroq yozing!"
+ }
+]

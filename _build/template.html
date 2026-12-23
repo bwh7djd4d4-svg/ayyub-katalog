@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AYYUB TECHNO SALE — iPhone katalogi, muddatli to'lov</title>
+<meta name="description" content="Andijon, Yangi bozor. Yangi va ishlatilgan iPhone'lar, 40% boshlang'ich to'lov bilan 1–8 oyga muddatli to'lov.">
+<style>
+@font-face{font-family:A;src:url(fonts/archivo-latin-400-normal.woff2) format('woff2');font-weight:400}
+@font-face{font-family:A;src:url(fonts/archivo-latin-800-normal.woff2) format('woff2');font-weight:800}
+:root{--bg:#0d0f14;--card:#171a22;--line:#262a35;--ink:#f3f1ea;--mute:#9a9fae;--acc:#ffcf3a;--grn:#3ccf8e}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 A,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+header{padding:28px 18px 18px;max-width:1100px;margin:auto}
+.brand{font-weight:800;font-size:28px;letter-spacing:-.5px;line-height:1.05}
+.brand b{color:var(--acc)}
+.tag{color:var(--mute);margin-top:6px}
+.info{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.info a,.info span{border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px}
+.info .tg{background:#2aa3e0;border-color:#2aa3e0;color:#fff;font-weight:800}
+.ph{background:var(--acc);border-color:var(--acc)!important;color:#111;font-weight:800}
+.bar{position:sticky;top:0;z-index:5;background:rgba(13,15,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar div{max-width:1100px;margin:auto;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar input{flex:1 1 100%;min-width:0;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:10px 12px;font:inherit}
+.bar button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--mute);border-radius:10px;padding:10px 12px;font:inherit;cursor:pointer;white-space:nowrap}
+.bar button.on{background:var(--ink);color:#111;border-color:var(--ink);font-weight:800}
+main{max-width:1100px;margin:auto;padding:16px 12px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pic{position:relative;aspect-ratio:3/4;background:#000}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:8px;left:8px;font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;background:var(--grn);color:#062}
+.badge.bu{background:#e9e6dc;color:#333}
+.b{padding:10px 11px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.n{font-weight:800;font-size:15px;line-height:1.2}
+.s{color:var(--mute);font-size:12px}
+.pr{font-weight:800;font-size:22px;color:var(--acc);margin-top:2px}
+.mo{font-size:13px}
+.mo b{color:var(--grn)}
+details{margin-top:6px;border-top:1px solid var(--line);padding-top:6px}
+summary{cursor:pointer;font-size:13px;color:var(--mute);list-style:none}
+summary::after{content:' ▾'}
+details[open] summary::after{content:' ▴'}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}
+td{padding:3px 0;border-bottom:1px dashed var(--line)}
+td:last-child{text-align:right;font-weight:800}
+.act{display:flex;gap:6px;margin-top:auto;padding-top:10px}
+.act a{flex:1;text-align:center;border-radius:10px;padding:9px 4px;font-size:13px;font-weight:800}
+.act .t{background:#2aa3e0;color:#fff}
+.act .p{background:var(--line)}
+.empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:40px}
+footer{max-width:1100px;margin:auto;padding:0 18px 40px;color:var(--mute);font-size:12.5px}
+@media(min-width:700px){.bar input{flex:1 1 auto}.bar button{flex:0}.brand{font-size:40px}main{gap:16px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">AYYUB <b>TECHNO</b> SALE</div>
+  <div class="tag">Yangi va ishlatilgan iPhone'lar · 40% boshlang'ich to'lov bilan 1–8 oyga muddatli to'lov · bitta pasport bilan · treyd-in</div>
+  <div class="info">
+    <span>📍 Andijon, Yangi bozor, Ma'muriy sud oldida</span>
+    <span>🕑 10:00–22:00</span>
+    <a class="tg" href="https://t.me/ayyubtechnosale">Telegram kanal</a>
+    <!--PHONES-->
+  </div>
+</header>
+<div class="bar"><div>
+  <input id="q" type="search" placeholder="Model qidirish: 16 Pro Max, 256…" aria-label="Qidirish">
+  <button data-f="all" class="on">Hammasi</button>
+  <button data-f="new">Yangi</button>
+  <button data-f="bu">B/U</button>
+</div></div>
+<main id="list"></main>
+<footer>Narxlar Telegram kanaldagi e'lon bo'yicha. Telefon sotilgan bo'lishi mumkin — mavjudligini Telegram yoki telefon orqali so'rang. Oylik to'lov 40% boshlang'ich to'lovdan keyingi summa.</footer>
+<script>
+const D=/*DATA*/[];
+const L=document.getElementById('list'),Q=document.getElementById('q');let F='all';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function card(d){
+  const m=d.months||{},rows=Object.keys(m).sort((a,b)=>a-b).map(k=>`<tr><td>${k} oy</td><td>${m[k]}$</td></tr>`).join('');
+  const bat=d.bat!=null?`🔋 ${d.bat}%${d.cycles?` · ${d.cycles} sikl`:''}`:'';
+  return `<article class="c"><div class="pic"><img loading="lazy" src="img/${esc(d.id)}.jpg" alt="${esc(d.name)} ${esc(d.mem)}"><span class="badge ${d.new?'':'bu'}">${d.new?'YANGI':'B/U'}</span></div>
+  <div class="b"><div class="n">${esc(d.name)} ${esc(d.mem)}</div>
+  <div class="s">${[bat,esc(d.sim),d.box?'Qutisi bor':''].filter(Boolean).join(' · ')}</div>
+  <div class="pr">${d.price}$</div>
+  ${m['8']?`<div class="mo">Oyiga <b>${m['8']}$</b> dan</div>`:''}
+  ${rows?`<details><summary>Muddatli to'lov jadvali</summary><table><tr><td>Boshlang'ich (40%)</td><td>${d.down}$</td></tr>${rows}</table></details>`:''}
+  <div class="act"><a class="t" href="https://t.me/ayyubtechnosale/${esc(d.id)}">Telegram</a><a class="p" href="tel:+998970602820">Qo'ng'iroq</a></div></div></article>`}
+function draw(){const q=Q.value.toLowerCase().replace(/\s+/g,'');
+  const r=D.filter(d=>(F==='all'||(F==='new')===!!d.new)&&(d.name+d.mem).toLowerCase().replace(/\s+/g,'').includes(q));
+  L.innerHTML=r.length?r.map(card).join(''):'<div class="empty">Hech narsa topilmadi</div>'}
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.classList.remove('on'));b.classList.add('on');F=b.dataset.f;draw()});
+Q.oninput=draw;draw();
+</script>
+</body>
+</html>
