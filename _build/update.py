@@ -15,6 +15,9 @@ if new:
 for f in os.listdir(os.path.join(B, 'img')):
     shutil.move(os.path.join(B, 'img', f), os.path.join(R, 'img', f))
 data = json.load(open(os.path.join(B, 'data.json')))
+sf = os.path.join(B, 'sotilgan.txt')
+sold = set(open(sf).read().split()) if os.path.exists(sf) else set()
+data = [d for d in data if d['id'] not in sold]
 keys = ('id', 'name', 'mem', 'bat', 'cycles', 'sim', 'box', 'new', 'price', 'down', 'months')
 items = [{k: d.get(k) for k in keys} for d in sorted(data, key=lambda d: -int(d['id']))
          if os.path.exists(os.path.join(R, 'img', f"{d['id']}.jpg"))]
